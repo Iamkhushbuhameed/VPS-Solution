@@ -1,7 +1,7 @@
 function About() {
   return (
     <section
-      id="about-vps"
+      id="about"
       className="relative overflow-hidden bg-[#080b1a] px-6 py-24 lg:px-8"
     >
       {/* Background Glow */}

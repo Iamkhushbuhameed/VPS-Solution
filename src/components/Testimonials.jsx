@@ -2,19 +2,19 @@ function Testimonials() {
   const testimonials = [
     {
       name: "Client Feedback",
-      role: "Business Client",
+      role: "PDC || POWER DRY CLEAN",
       message:
         "VPS understood our requirements and built a solution around our actual business workflow.",
     },
     {
       name: "Client Feedback",
-      role: "Business Owner",
+      role: "REAL ESTATE",
       message:
         "The process was simple, professional and focused on delivering a practical digital solution.",
     },
     {
       name: "Client Feedback",
-      role: "Business Client",
+      role: "SEPL",
       message:
         "A responsive and modern digital experience that made our business easier to manage.",
     },
