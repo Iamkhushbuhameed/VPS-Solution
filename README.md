@@ -1,16 +1,90 @@
-# React + Vite
+VPS Solution
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern and responsive business website developed for VPS Solution, providing digital solutions and professional services to businesses.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Responsive and modern UI
+- Mobile, tablet and desktop friendly
+- Professional landing page
+- Services section
+- About section
+- Contact/Enquiry form
+- Clean and reusable React components
+- Fast and optimized frontend
+- Smooth navigation
+- Modern styling with Tailwind CSS
 
-## React Compiler
+🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- Tailwind CSS
+- Vite
+- HTML5
+- CSS3
 
-## Expanding the Oxlint configuration
+📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+VPS-Solution/
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   └── App.jsx
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+
+⚙️ Installation & Setup
+
+Clone the repository:
+
+git clone https://github.com/Iamkhushbuhameed/VPS-Solution.git
+
+Go to the project directory:
+
+cd VPS-Solution
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+The application will run locally using the Vite development server.
+
+📱 Responsive Design
+
+The website is designed to provide a smooth experience across:
+
+- 💻 Desktop
+- 📱 Mobile
+- 📲 Tablet
+
+🎯 Purpose
+
+The purpose of this project is to create a professional online presence for VPS Solution and provide visitors with clear information about the company's services and an easy way to get in touch.
+
+🔮 Future Improvements
+
+- Backend integration
+- Database integration
+- Admin dashboard
+- Contact form email automation
+- SEO optimization
+- Deployment and production optimization
+
+👩‍💻 Developer
+
+Khushbu Hameed
+
+Full Stack Developer
+
+---
+
+⭐ If you like this project, consider giving the repository a star!
